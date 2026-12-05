@@ -1,0 +1,4 @@
+PUBLISHED — HR Analytics – Workforce, Attrition & Compensation
+Tableau Public URL: https://public.tableau.com/app/profile/anshu.lihitkar/viz/HRAnalyticsWorkforceAttritionCompensation/CompensationEquity
+
+The student supplied this URL after publishing. The public page was visible in the student's browser, and the student confirmed that sheet tabs are now visible. The URL opens on Compensation Equity; use the workbook tabs to navigate the dashboards. The source is an instructor-approved synthetic dataset; workbook extracts are aggregate-only.
